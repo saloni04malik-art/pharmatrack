@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pharmacy Registration - PharmaTrack</title>
+    <link rel="stylesheet" type="text/css" href="style_register.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="register-box">
+        <a href="welcome.html" class="back-link">&larr; Back to Home</a>
+        <h2>Pharmacy Registration</h2>
+
+<form action="pharmacy_register.php" method="POST" onsubmit="return validatePharmacyRegister()">
+
+            <div class="form-row">
+                <label>Name:</label>
+                <input class="input-field" type="text" name="pname" id="pname" placeholder="Pharmacy Name" required>
+            </div>
+
+            <div class="form-row">
+                <label>Email:</label>
+                <input class="input-field" type="text" name="pemail" id="pemail" placeholder="Email" required>
+            </div>
+
+            <div class="form-row">
+                <label>Password:</label>
+                <input class="input-field" type="password" name="ppassword" id="ppassword" placeholder="Password" required>
+            </div>
+
+            <div class="form-row">
+                <label>Phone:</label>
+                <input class="input-field" type="text" name="phone" id="phone" placeholder="Phone Number" required>
+            </div>
+
+            <div class="form-row">
+                <label>Address:</label>
+                <input class="input-field" type="text" name="address" id="address" placeholder="Address" required>
+            </div>
+
+            <input class="btn" type="submit" value="Register">
+            <input class="btn-secondary" type="reset" value="Clear">
+
+        </form>
+
+        <p class="small-text">
+            Already registered?
+            <a href="pharmacy_login.html">Login</a>
+        </p>
+    </div>
+
+</body>
+</html>

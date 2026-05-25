@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Medicine - PharmaTrack</title>
+
+  <style>
+      body {
+          background-color: lightgray;
+          font-family: Arial, sans-serif;
+          padding-top: 40px;
+          text-align: center;
+      }
+
+      /* White card */
+      .form-box {
+          width: 550px;
+          margin: auto;
+          background-color: white;
+          padding: 30px 40px;
+          border-radius: 15px;
+          box-shadow: 0px 0px 15px gray;
+      }
+
+      h2 {
+          color: darkgreen;
+          margin-bottom: 25px;
+      }
+
+      /* FORM ROW → LABEL + INPUT SAME LINE */
+      .row {
+          margin: 18px 0;
+          text-align: left;
+      }
+
+      label {
+          width: 180px;
+          display: inline-block;
+          font-weight: bold;
+          font-size: 17px;
+      }
+
+      input[type="text"],
+      input[type="number"] {
+          width: 250px;
+          padding: 8px;
+          border: 1px solid gray;
+          border-radius: 8px;
+          font-size: 16px;
+      }
+
+      /* Buttons */
+      .btn {
+          padding: 10px 25px;
+          border: none;
+          border-radius: 20px;
+          font-size: 16px;
+          cursor: pointer;
+          margin: 10px 10px;
+      }
+
+      .add-btn {
+          background-color: darkgreen;
+          color: white;
+      }
+
+      .reset-btn {
+          background-color: gray;
+          color: white;
+      }
+  </style>
+
+</head>
+<body>
+
+  <div class="form-box">
+      <h2>Add Medicine</h2>
+
+      <form action="add_medicine.php" method="POST">
+
+          <div class="row">
+              <label>Medicine Name:</label>
+              <input type="text" name="med_name" required>
+          </div>
+
+          <div class="row">
+              <label>Brand:</label>
+              <input type="text" name="brand">
+          </div>
+
+          <div class="row">
+              <label>Type:</label>
+              <input type="text" name="med_type">
+          </div>
+
+          <div class="row">
+              <label>Price:</label>
+              <input type="number" name="price" required>
+          </div>
+
+          <div class="row">
+              <label>Quantity:</label>
+              <input type="number" name="quantity" required>
+          </div>
+
+          <div class="row">
+              <label>Remaining Stock:</label>
+              <input type="number" name="balance" required>
+          </div>
+
+          <div class="row">
+              <label>Pharmacy ID:</label>
+              <input type="number" name="phar_id" required>
+          </div>
+
+          <br>
+          
+          <input class="btn add-btn" type="submit" value="Add Medicine">
+          <input class="btn reset-btn" type="reset" value="Reset">
+
+      </form>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Login - PharmaTrack</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="login-box">
+        <a href="welcome.html" class="back-link">&larr; Back to Home</a>
+
+        <h2>USER LOGIN</h2>
+
+<form action="user_login.php" method="POST" onsubmit="return validateUserLogin()">
+
+            <div class="form-row">
+                <label>Email:</label>
+                <input class="input-field" type="text" name="uemail" id="uemail" placeholder="Email" required>
+            </div>
+
+            <div class="form-row">
+                <label>Password:</label>
+                <input class="input-field" type="password" name="upassword" id="upassword" placeholder="Password" required>
+            </div>
+
+            <input class="btn" type="submit" value="Login">
+        </form>
+
+        <p class="small-text">
+            Don't have an account?
+            <a href="user_register.html">Sign Up</a>
+        </p>
+    </div>
+
+</body>
+</html>

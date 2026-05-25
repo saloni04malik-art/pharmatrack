@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Registration - PharmaTrack</title>
+    <link rel="stylesheet" type="text/css" href="style_register.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="register-box">
+        <a href="welcome.html" class="back-link">&larr; Back to Home</a>
+        <h2>User Registration</h2>
+
+<form action="user_register.php" method="POST" onsubmit="return validateUserRegister()">
+
+            <div class="form-row">
+                <label>Name:</label>
+                <input class="input-field" type="text" name="uname" id="uname" placeholder="Your Name" required>
+            </div>
+
+            <div class="form-row">
+                <label>Email:</label>
+                <input class="input-field" type="text" name="uemail" id="uemail" placeholder="Email" required>
+            </div>
+
+            <div class="form-row">
+                <label>Password:</label>
+                <input class="input-field" type="password" name="upassword" id="upassword" placeholder="Password" required>
+            </div>
+
+            <input class="btn" type="submit" value="Register">
+            <input class="btn-secondary" type="reset" value="Clear">
+
+        </form>
+
+        <p class="small-text">
+            Already a user?
+            <a href="user_login.html">Login</a>
+        </p>
+    </div>
+
+</body>
+</html>

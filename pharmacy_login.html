@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pharmacy Login - PharmaTrack</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="login-box">
+        <a href="welcome.html" class="back-link">&larr; Back to Home</a>
+        <h2>Pharmacy Login</h2>
+
+<form action="pharmacy_login.php" method="POST" onsubmit="return validatePharmacyLogin()">
+
+            <div class="form-row">
+                <label>Email:</label>
+                <input class="input-field" type="text" name="pemail" id="pemail" placeholder="Email" required>
+            </div>
+
+            <div class="form-row">
+                <label>Password:</label>
+                <input class="input-field" type="password" name="ppassword" id="ppassword" placeholder="Password" required>
+            </div>
+
+            <input class="btn" type="submit" value="Login">
+        </form>
+
+        <p class="small-text">
+            Don't have a pharmacy account?
+            <a href="pharmacy_register.html">Register</a>
+        </p>
+    </div>
+
+</body>
+</html>

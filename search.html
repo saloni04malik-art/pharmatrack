@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Search Medicine - PharmaTrack</title>
+
+  <style>
+      body {
+          background-color: lightgray;
+          font-family: Arial, sans-serif;
+          text-align: center;
+          padding-top: 40px;
+      }
+
+      .box {
+          width: 520px;
+          margin: auto;
+          background-color: white;
+          padding: 30px 40px;
+          border-radius: 15px;
+          box-shadow: 0px 0px 15px gray;
+      }
+
+      h2 {
+          color: darkgreen;
+      }
+
+      p {
+          color: black;
+          margin-bottom: 25px;
+          font-size: 16px;
+      }
+
+      label {
+          font-size: 18px;
+          font-weight: bold;
+      }
+
+      input[type="text"] {
+          width: 300px;
+          padding: 10px;
+          border-radius: 8px;
+          border: 1px solid gray;
+          font-size: 16px;
+      }
+
+      input[type="submit"] {
+          margin-top: 20px;
+          padding: 10px 25px;
+          font-size: 16px;
+          border: none;
+          border-radius: 20px;
+          background-color: darkgreen;
+          color: white;
+          cursor: pointer;
+      }
+  </style>
+
+</head>
+<body>
+
+  <div class="box">
+      <h2>Search For Medicine Availability</h2>
+
+      <form action="search.php" method="POST">
+          <label>Medicine Name:</label><br><br>
+          <input type="text" name="med_name" required><br><br>
+
+          <input type="submit" value="Search">
+      </form>
+  </div>
+
+</body>
+</html>

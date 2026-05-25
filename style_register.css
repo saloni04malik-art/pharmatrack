@@ -1,0 +1,95 @@
+/* Universal */
+* {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Background */
+body {
+    background-color: lightgray;
+    padding-top: 60px;
+}
+
+/* Registration box */
+.register-box {
+    width: 500px;
+    height: 550px;
+    margin: auto;
+    background-color: white;
+    padding: 40px 25px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 18px gray;
+}
+
+/* Heading */
+h2 {
+    color: navy;
+    font-size: 28px;
+    margin-bottom: 35px;
+}
+
+/* Form row */
+.form-row {
+    margin: 22px 0;
+}
+
+/* Label */
+.form-row label {
+    width: 130px;
+    display: inline-block;
+    text-align: right;
+    font-weight: bold;
+    font-size: 18px;
+    margin-right: 10px;
+}
+
+/* Input fields */
+.input-field {
+    width: 230px;
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+/* Buttons */
+.btn {
+    width: 50%;
+    padding: 12px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 25px;
+    font-size: 18px;
+}
+
+.btn-secondary {
+    width: 50%;
+    padding: 12px;
+    background-color: gray;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* Bottom text */
+.small-text {
+    margin-top: 30px;
+    font-size: 15px;
+}
+
+.back-link {
+    display: block;
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: navy;
+    text-decoration: none;
+}
+.back-link:hover {
+    text-decoration: underline;
+}
